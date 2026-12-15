@@ -1,4 +1,4 @@
-# ⚡ SwiftServe
+# SwiftServe
 
 An on-demand service booking and marketplace mobile application built with **Flutter** and **Firebase**. **SwiftServe** bridges the gap between clients and skilled freelance professionals (barbers, phone/tech repair specialists, stylists, plumbers, electricians, mechanics, and more), offering a streamlined, real-time booking and job tracking experience.
 
@@ -6,9 +6,9 @@ An on-demand service booking and marketplace mobile application built with **Flu
 
 ---
 
-## 📱 Features Overview
+## Features Overview
 
-### 👤 Client Experience
+###  Client Experience
 - **Interactive Onboarding & Welcome:** Engaging onboarding flow featuring smooth page indicators and liquid swipe transitions.
 - **Service Discovery & Search:** Browse diverse service categories (e.g., Tech Repair, Barbering, Styling, Plumbing) with real-time text search and filters. *Providers load from Firestore with a curated seed fallback.*
 - **Advanced Search & Filter:** Dynamic modal bottom sheet to filter providers by minimum rating (4.0+, 4.5+, 4.8+), price cap, maximum distance, and availability today, plus multi-criteria sorting (Rating, Price, Distance).
@@ -47,13 +47,13 @@ An on-demand service booking and marketplace mobile application built with **Flu
 - **Schedule & Availability:** Configure work schedules and toggle real-time availability. *UI state only, not yet persisted.*
 - **Earnings & Analytics:** Track revenue, completed jobs, and detailed transaction histories. *Static demo charts; withdrawal is simulated.*
 
-### 🛡️ Admin & Moderation Suite
+### Admin & Moderation Suite
 - **Admin Dashboard:** High-level overview of platform metrics, active jobs, and users. *Demo metrics.*
 - **Provider Moderation:** Review incoming worker registrations and approve or reject provider profiles. *UI flow with demo reports.*
 - **User Management:** Manage client and provider accounts across the platform. *Demo list.*
 - **Access:** Reachable from `ProfilePage` via the **Admin Portal** toggle.
 
-### 🔐 Authentication & Security
+### Authentication & Security
 - **Role-Based Routing (`AuthGate`):** Dynamically steers users to Client or Provider workspaces based on their Firestore role profile.
 - **Multiple Sign-In Options:**
   - Email & Password authentication.
@@ -63,7 +63,7 @@ An on-demand service booking and marketplace mobile application built with **Flu
 
 ---
 
-## 📊 Implementation Status
+# Implementation Status
 
 | Area | Status | Notes |
 | --- | --- | --- |
