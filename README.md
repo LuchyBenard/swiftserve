@@ -130,7 +130,7 @@ The following features would move SwiftServe from prototype to production. Order
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## Tech Stack & Architecture
 
 - **Framework:** [Flutter](https://flutter.dev) / [Dart](https://dart.dev) (Dart SDK `^3.10.7`)
 - **Backend & Cloud Services:**
@@ -186,7 +186,7 @@ The following features would move SwiftServe from prototype to production. Order
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 swiftserve/
@@ -259,7 +259,7 @@ swiftserve/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -330,7 +330,7 @@ Make sure you have the following installed on your machine:
 
 ---
 
-## 🧪 Testing & Code Quality
+## Testing & Code Quality
 
 - **Run widget and unit tests:**
   ```bash
@@ -365,7 +365,7 @@ Make sure you have the following installed on your machine:
 
 ---
 
-## ⚠️ Known Limitations
+## Known Limitations
 
 - **Payments require deployment:** the Flutter side calls a `initializePayment` Cloud Function. Without a deployed function and `PAYSTACK_SECRET_KEY`, card payments fail gracefully; cash/bank transfers record pending transactions only.
 - **Push requires platform setup:** FCM tokens are stored, but delivery depends on APNs/FCM credentials and server-side senders.
@@ -380,7 +380,7 @@ Make sure you have the following installed on your machine:
 
 ---
 
-## 👥 User Roles & Flow
+# User Roles & Flow
 
 ```
                     ┌──────────────────────┐
