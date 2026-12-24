@@ -2,8 +2,6 @@
 
 An on-demand service booking and marketplace mobile application built with **Flutter** and **Firebase**. **SwiftServe** bridges the gap between clients and skilled freelance professionals (barbers, phone/tech repair specialists, stylists, plumbers, electricians, mechanics, and more), offering a streamlined, real-time booking and job tracking experience.
 
-> **Status:** Functional Flutter app with live Firebase authentication, Firestore-backed chat, bookings, and provider directory, plus Cloud Storage uploads, FCM scaffolding, Paystack payment functions, Firestore/Storage security rules,and CI.
-
 ## Features Overview
 
 ###  Client Experience
@@ -37,7 +35,7 @@ An on-demand service booking and marketplace mobile application built with **Flu
 - **Ratings & Reviews:** Leave 5-star ratings and written feedback once a job is complete. *UI only — reviews are not yet persisted to Firestore.*
 - **Profile & History:** Manage personal details, saved addresses, favorite providers, and historical bookings.
 
-### 🛠️ Service Provider Portal
+### Service Provider Portal
 - **Provider Registration:** Onboarding workflow for professionals to submit their category, experience, base rates, bio, and location. *Writes to Firestore on sign-up.*
 - **Verification Upload UI:** Screen for submitting verification documents. *Uploads to Firebase Storage and submits `verificationStatus: pending`.*
 - **Dedicated Dashboard:** Bottom navigation optimized for providers (Active Jobs, Schedule, Earnings, Availability).
