@@ -8,7 +8,6 @@ An on-demand service booking and marketplace mobile application built with **Flu
 - **Interactive Onboarding & Welcome:** Engaging onboarding flow featuring smooth page indicators and liquid swipe transitions.
 - **Service Discovery & Search:** Browse diverse service categories (e.g., Tech Repair, Barbering, Styling, Plumbing) with real-time text search and filters. *Providers load from Firestore with a curated seed fallback.*
 - **Advanced Search & Filter:** Dynamic modal bottom sheet to filter providers by minimum rating (4.0+, 4.5+, 4.8+), price cap, maximum distance, and availability today, plus multi-criteria sorting (Rating, Price, Distance).
-- **Favorites & Saved Providers:** Heart and bookmark favorite service professionals directly from cards or profiles, with reactive local persistence and a dedicated "Saved Providers" screen.
 - **Address & GPS Location Picker:** Manage multiple saved addresses (Home, Work, Other) or auto-detect current coordinates via a simulated satellite GPS lookup.
 - **Provider Profiles & Portfolios:** Comprehensive provider profiles displaying ratings, review counts, distances, hourly/base pricing, bios, and service offerings.
 - **Multi-Step Booking Flow:**
